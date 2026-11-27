@@ -94,3 +94,10 @@ The Tanzaku and Hearthstone pickers are original implementations created for thi
 ## License
 
 [MIT](LICENSE) © 2026 HANCORE-linux
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/quickshell-dots**](https://github.com/HANCORE-linux/quickshell-dots), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
